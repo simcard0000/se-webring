@@ -673,6 +673,11 @@ const allSites = [
         "name": "Pari Vansjalia",
         "year": 2028,
         "website": "https://parivansjalia.com/"
+    },
+    {
+        "name": "Tony Sun",
+        "year": 2025,
+        "website": "https://tonysun.tech/"
     }
 ];
 
