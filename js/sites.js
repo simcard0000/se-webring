@@ -675,6 +675,11 @@ const allSites = [
         "website": "https://parivansjalia.com/"
     },
     {
+        "name": "Jayden Shin",
+        "year": 2031,
+        "website": "https://jayden-shin.vercel.app/"
+    },
+    {
         "name": "Tony Sun",
         "year": 2025,
         "website": "https://tonysun.tech/"
